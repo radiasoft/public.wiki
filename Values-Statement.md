@@ -1,4 +1,5 @@
 RadiaSoft, LLC is committed the following core values:
+
 I.	Respect for each other, our customers, and our collaborators
 II.	Persistence in working toward correct solutions
 III.	Advancing science through computation
