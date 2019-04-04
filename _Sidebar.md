@@ -1,8 +1,8 @@
 ***Mission Statement***
-* [[Mission Statment]]
+* [[Mission Statement]]
 
 ***Values Statement***
-* [[Values Statment]]
+* [[Values Statement]]
 
 ***Restaurants***
 * [[Favorite Boulder Restaurants]]
