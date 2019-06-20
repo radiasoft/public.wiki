@@ -1,4 +1,4 @@
-RadiaSoft, LLC is committed the following:
+RadiaSoft, LLC is committed to the following:
 
 #### Pursuit of Excellence
 We strive for the highest professional standards in our work and aim to be the best in everything we do. 
