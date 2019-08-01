@@ -1,4 +1,4 @@
-***The RadiaSoft Mission and Values***
+***[RadiaSoft](http://radiasoft.net) Mission & Values***
 * [[Mission Statement]]
 * [[Values Statement]]
 
