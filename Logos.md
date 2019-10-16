@@ -1,0 +1,1 @@
+RadiaSoft's logo is the foundation of a strong visual identity for the company. 
