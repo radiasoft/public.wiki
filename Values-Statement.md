@@ -1,4 +1,4 @@
-RadiaSoft, LLC is committed the following core values:
+RadiaSoft LLC is committed the following core values:
 
 1. Respect for each other, our customers, and our collaborators
 1. Persistence in working toward correct solutions
