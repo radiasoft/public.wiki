@@ -2,7 +2,7 @@
 * [[Mission Statement]]
 * [[Values Statement]]
 
-***[DOE Contract References]
+***[DOE Contract References]***
 * [[DOE Disclaimer]]
 
 ***Restaurants***
