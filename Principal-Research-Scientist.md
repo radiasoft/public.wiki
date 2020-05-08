@@ -13,6 +13,8 @@ Requires a PhD in the physical sciences, engineering, computer science or a rela
 
 Typically reports to a company executive.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 ### Evaluation criteria:
 
