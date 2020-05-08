@@ -27,7 +27,7 @@
     - Ilya Pogorelov (Senior Research Scientist)
     - Stephen Webb (Senior Research Scientist, Associate Group Leader)
 
-Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/)
+Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 ### Role and Responsibility of Group Leaders
 
