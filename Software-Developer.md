@@ -10,6 +10,8 @@ Requires a bachelor's degree and and at least one year of experience.
 
 Typically reports to a supervisor.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 ## Evaluation criteria:
 
