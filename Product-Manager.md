@@ -4,6 +4,8 @@ Reports to the President.
 
 Requires an MS degree and 5 years of relevant experience.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 ### Evaluation criteria:
 
@@ -21,7 +23,7 @@ Requires an MS degree and 5 years of relevant experience.
 
 3. Leadership
     - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
-    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/ops/wiki/Leadership-Characteristics).
+    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
     - This person has mentored me or someone I know in the past year.
     - I feel comfortable asking this person for advice or guidance when I'm trying to make a decision.
 
