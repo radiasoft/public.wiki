@@ -1,4 +1,4 @@
-### What does 'leadership' mean to you?
+### RadiaSoft encourages everyone on the team to develop leadership skills.
 #### The following characteristics are not listed in any particular order.
 1. direct, open communicator
 2. empathetic
@@ -28,3 +28,4 @@
 26. fair
 27. trustworthy
 28. approachable
+#### The above list has been adapted with permission from [Impact Management Sytems, LLC](http://www.impactms.com/)
