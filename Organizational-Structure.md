@@ -45,4 +45,6 @@ RadiaSoft groups are allocated internal resources for proposal writing, attendin
 
 If an employee is unhappy with how things are going, they should raise the issue with both their group leader and/or any relevant project leaders. If conflicts cannot be resolved at that level, the situation should be escalated to the President, CEO and/or CTO. If they prefer, any frustrated employee is welcome and encouraged to speak directly with the President, CEO or CTO.
 
-Group leaders are part of a management committee, which meets weekly with company executives to discuss company performance. They contribute to the setting of corporate goals, and assess the extent to which corporate goals are being achieved. Group leaders and project leaders with significant funding will be given the opportunity to participate in an external management training program. RadiaSoft works with and highly recommends [Impact Management Sytems, LLC](http://www.impactms.com/).
+Group leaders are part of a management committee, which meets weekly with company executives to discuss company performance. They contribute to the setting of corporate goals, and assess the extent to which corporate goals are being achieved. Group leaders and project leaders with significant funding will be given the opportunity to participate in an external management training program. 
+
+RadiaSoft works with and highly recommends [Impact Management Sytems, LLC](http://www.impactms.com/).
