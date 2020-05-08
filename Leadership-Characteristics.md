@@ -28,4 +28,4 @@
 26. fair
 27. trustworthy
 28. approachable
-#### The above list has been adapted with permission from [Impact Management Sytems, LLC](http://www.impactms.com/)
+#### The above list has been adapted with permission from [Impact Management Sytems, LLC](http://www.impactms.com/).
