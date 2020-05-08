@@ -1,1 +1,1 @@
-This wiki page is now part of our [Public Repository](https://github.com/radiasoft/public/wiki/Operations-Manager)
+This page has been moved to the [Public RadiaSoft Wiki](https://github.com/radiasoft/public/wiki/Operations-Manager)
