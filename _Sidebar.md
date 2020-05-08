@@ -1,4 +1,4 @@
-***[RadiaSoft](http://radiasoft.net) Mission & Values***
+**[RadiaSoft](http://radiasoft.net) Mission & Values**
 * [[Mission Statement]]
 * [[Values Statement]]
 
@@ -7,5 +7,5 @@
 * [[Job Descriptions]]
 * [[Performance Evaluations]]
 
-***DOE Support Acknowledgment***
+**DOE Support Acknowledgment**
 * [[DOE Disclaimer]]
