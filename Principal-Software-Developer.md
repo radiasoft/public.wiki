@@ -13,6 +13,8 @@ Requires a bachelors degree and 10 years of experience.
 
 Typically reports to a company executive.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 ## Evaluation criteria:
 
