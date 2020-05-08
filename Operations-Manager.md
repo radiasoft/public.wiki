@@ -1,8 +1,8 @@
 ## Job Description
 
-Responsible for all aspects of company financials and their administration. Maintains bookkeeping and accounting practices compliant with federal and state regulations. Administrator of company human resource related activities. Communicates frequently and effectively with all company staff.
+Responsible for project management and coordination with accounting and scientific personnel and with RadiaSoft management. Assists scientists and other personnel in submitting proposals and complying with rules of contracts and grants. Administrates and reviews contracts. Communicates frequently and effectively with all company staff.
 
-Requires a bachelor degree and 6 years experience.
+Requires a masters degree and 3 years of experience.
 
 Typically reports to a supervisor.
 
@@ -12,7 +12,7 @@ Typically reports to a supervisor.
 1. Technical Performance
     - At least one technical contribution within the past year was exceptional and amazing.
     - Consistently completes assignments accurately and on time.
-    - Rapidly develops new knowledge, expertise, and capabilities.
+    - Rapidly develops knowledge, expertise and capabilities in new technical areas.
     - Contributions above and beyond the job description.
 
 2. Communication and Teamwork
@@ -23,13 +23,14 @@ Typically reports to a supervisor.
 
 3. Leadership
     - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
-    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
+    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/ops/wiki/Leadership-Characteristics).
     - I feel comfortable asking this person for advice or guidance when I'm trying to make a decision.
 
 4. Impact and Influence
-    - Contributes to the development or improvement of one or more RadiaSoft policies, proposal submissions, compliance, or other administrative documents or procedures.
+    - Contributes to the development and improvement of company policies, procedures and culture.
     - Builds and maintains professional relationships with external collaborators, customers, and funding agencies.
 
 5. Business Development
     - Contributes effectively to proposal preparation and submission.
     - Contributes effectively to post-award activities for new business.
+
