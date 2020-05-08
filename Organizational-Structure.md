@@ -6,7 +6,7 @@
     - Paul Moeller (Principal Software Developer)
 
   + Paula Messamer (Product Manager, Group Leader)
-    - Beck Cotter (Research Administrator)
+    - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
     - Remy Poore (Scientific Technical Writer)
     - Leslie Rosczyk (Accounting and HR Specialist)
