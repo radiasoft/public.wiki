@@ -4,7 +4,7 @@ Leads the organization in all respects, focusing on the following top 3 prioriti
 2. Recruits and retains world class employees with a challenging and rewarding work environment.
 3. Defines and effectively communicates the [RadiaSoft vision](https://github.com/radiasoft/public/wiki/Mission-Statement) and [company values](https://github.com/radiasoft/public/wiki/Values-Statement).
 
-Responsible for company policies, objectives and initiatives with regard to business development, scientific discovery, R&D, product development, marketing and sales, human resources, and customer satisfaction. Ensures that R&D activities will maintain RadiaSoft's competitive position and profitability. Has a high-level understanding of scientific R&D, engineering principles and software development. Collaborates effectively with the CTO, the Product Manager, all senior supervisory personnel, as well as operations, accounting and HR leads. Because RadiaSoft is a small business, the President/CEO must also play the role of a [Principal Research Scientist](https://github.com/radiasoft/ops/wiki/Principal-Research-Scientist), although this situation is evolving as the company grows.
+Responsible for company policies, objectives and initiatives with regard to business development, scientific discovery, R&D, product development, marketing and sales, human resources, and customer satisfaction. Ensures that R&D activities will maintain RadiaSoft's competitive position and profitability. Has a high-level understanding of scientific R&D, engineering principles and software development. Collaborates effectively with the CTO, the Product Manager, all senior supervisory personnel, as well as operations, accounting and HR leads. Because RadiaSoft is a small business, the President/CEO must also play the role of a [Principal Research Scientist](https://github.com/radiasoft/public/wiki/Principal-Research-Scientist), although this situation is evolving as the company grows.
 
 Requires a PhD in the physical sciences, engineering, computer science or a related field, with 10 years of R&D success, a corresponding record of publications and invited presentations, and a strong international reputation. In addition, the position requires 5 years experience in corporate management.
 
@@ -34,7 +34,7 @@ Reports to the RadiaSoft Board of Managers
     - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
     - Creates a work environment where RadiaSoft employees feel empowered to demonstrate leadership.
     - This person has mentored me or someone I know in the past year.
-    - Demonstrates all [RadiaSoft leadership characteristics](https://github.com/radiasoft/ops/wiki/Leadership-Characteristics).
+    - Demonstrates all [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
     - I feel comfortable asking this person for guidance when trying to make a decision.
 
 4. Impact and Influence
