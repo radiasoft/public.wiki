@@ -12,6 +12,8 @@ Requires a PhD and 4 years of experience in the field or in a related area.
 
 Typically reports to a supervisor or company executive.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 ### Evaluation criteria:
 
