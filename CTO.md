@@ -5,6 +5,8 @@ Requires an MS in computer science, with 10 years of experience in software deve
 
 Reports to the CEO.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ***
 
 ### Evaluation criteria:
