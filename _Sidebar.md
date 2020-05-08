@@ -1,8 +1,8 @@
-**[RadiaSoft](http://radiasoft.net) Mission & Values**
+**RadiaSoft Mission & Values**
 * [[Mission Statement]]
 * [[Values Statement]]
 
-**[RadiaSoft](http://radiasoft.net) Structure**
+**RadiaSoft Structure**
 * [[Organizational Structure]]
 * [[Job Descriptions]]
 * [[Performance Evaluations]]
