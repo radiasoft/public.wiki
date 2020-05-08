@@ -6,6 +6,8 @@ Requires a masters degree and 3 years of experience.
 
 Typically reports to a supervisor.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 ---
 ### Evaluation criteria:
 
@@ -23,7 +25,7 @@ Typically reports to a supervisor.
 
 3. Leadership
     - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
-    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/ops/wiki/Leadership-Characteristics).
+    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
     - I feel comfortable asking this person for advice or guidance when I'm trying to make a decision.
 
 4. Impact and Influence
