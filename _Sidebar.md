@@ -2,13 +2,10 @@
 * [[Mission Statement]]
 * [[Values Statement]]
 
-**RadiaSoft Structure**
+**[RadiaSoft](http://radiasoft.net) Structure**
 * [[Organizational Structure]]
 * [[Job Descriptions]]
 * [[Performance Evaluations]]
 
 ***DOE Contract References***
 * [[DOE Disclaimer]]
-
-***Restaurants***
-* [[Favorite Boulder Restaurants]]
