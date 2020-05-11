@@ -22,7 +22,7 @@
     - Nicholas Goldring (Associate Research Scientist)
     - Xi Tan (Associate Research Scientist)
 
-  + David Bruhwiler (CEO)
+  + Interim group leader:  David Bruhwiler (CEO)
     - Dan T. Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
     - Stephen Webb (Senior Research Scientist, Associate Group Leader)
