@@ -1,31 +1,31 @@
 * David Bruhwiler (President and CEO)
 
-  + Robert Nagler (CTO)
+  + Robert Nagler (CTO) / Group Leader: Software
     - Evan Carlin (Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Paul Moeller (Principal Software Developer)
 
-  + Paula Messamer (Product Manager, Group Leader)
+  + Paula Messamer (Product Manager) / Group Leader: Administration
     - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
     - Remy Poore (Scientific Technical Writer)
     - Leslie Rosczyk (Accounting and HR Specialist)
 
-  + Jonathan Edelen (Research Scientist, Group Leader)
+  + Jonathan Edelen (Research Scientist) / Group Leader: Automation
     - Callie Federer (Associate Research Scientist)
     - Boaz Nash (Research Scientist)
     - Christopher Hall (Research Scientist)
 
-  + Nathan Cook (Research Scientist, Group Leader)
+  + Nathan Cook (Research Scientist) / Group Leader: Applied Physics
     - Johan Carlsson (Principal Research Scientist)
     - Stephen Coleman (Research Scientist)
     - Nicholas Goldring (Associate Research Scientist)
     - Xi Tan (Associate Research Scientist)
 
-  + Interim group leader:  David Bruhwiler (CEO)
+  + David Bruhwiler / Group Leader: Accelerator Theory
     - Dan T. Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
-    - Stephen Webb (Senior Research Scientist, Associate Group Leader)
+    - Stephen Webb (Senior Research Scientist) / Associate Group Leader
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
