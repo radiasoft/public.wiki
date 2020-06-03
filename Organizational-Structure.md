@@ -5,7 +5,7 @@
     - Michael Keilman (Senior Software Developer)
     - Paul Moeller (Principal Software Developer)
 
-  + Paula Messamer (Product Manager) / Group Leader: Administration
+  + Paula Messamer (Product Manager) / Group Leader: Operations & Marketing
     - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
     - Remy Poore (Scientific Technical Writer)
@@ -22,7 +22,7 @@
     - Nicholas Goldring (Associate Research Scientist)
     - Xi Tan (Associate Research Scientist)
 
-  + David Bruhwiler / Group Leader: Accelerator Theory
+  + David Bruhwiler / Interim Group Leader: Theory
     - Dan T. Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
     - Stephen Webb (Senior Research Scientist) / Associate Group Leader
