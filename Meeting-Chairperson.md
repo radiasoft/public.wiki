@@ -9,7 +9,7 @@ I. Prepare for the meeting
    * Plan your action for each agenda item  
 
 II. Conduct the meeting
-   * Start on time
+   * Start on time (for Zoom, Skype, etc. -- initiate meeting 5 minutes prior to start time)
    * Assign a timekeeper
    * Assign a secretary to take notes
    * Review the [ground rules](https://github.com/radiasoft/public/wiki/All-Meeting-Participants)
