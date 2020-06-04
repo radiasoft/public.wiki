@@ -7,5 +7,9 @@
 * [[Job Descriptions]]
 * [[Performance Evaluations]]
 
+**Rules & Expectations for RadiaSoft Meetings:**
+* [[Meeting Chairperson]]
+* [[All Meeting Participants]]
+
 **DOE Support Acknowledgment**
 * [[DOE Disclaimer]]
