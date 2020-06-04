@@ -12,7 +12,7 @@ II. Conduct the meeting
    * Start on time
    * Assign a timekeeper
    * Assign a secretary to take notes
-   * Review the [[https://github.com/radiasoft/ops/wiki/All-Meeting-Participants][ground rules]]
+   * Review the [ground rules](https://github.com/radiasoft/public/wiki/All-Meeting-Participants)
    * Review purpose and objectives of the meeting
    * Review and revise agenda
    * Manage attendees and agenda 
