@@ -1,5 +1,5 @@
 ### Arrive at the meeting at least two minutes before the start time.
-### Put your phone on vibrate.
+### Silence phone, computer, etc. as necessary to prevent interruptions.
 ### Share all relevant information.
 ### State your views and invite genuine comment.
 ### Explain your reasoning and intent.
