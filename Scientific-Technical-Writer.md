@@ -2,7 +2,7 @@
 
 The Scientific Technical Writer must effectively convey complex scientific concepts and software technologies to a broad audience. Writing and editing of text for websites, wiki pages, brochures, advertisements, software user manuals, social media postings, grant proposals, etc. Writing commercialization plans for grant proposals, which requires searches of relevant scientific literature, comprehension of business reports on emerging technologies, and effective communication with technical staff. Participation in marketing activities, including representation of RadiaSoft at technical conferences. Frequent collaboration with management, marketing vendors, product managers, scientific researchers and software developers. 
 
-Requires a bachelors degree and 3 years of experience in scientific technical writing.
+Requires a bachelor's degree and 3 years of experience in scientific technical writing.
 
 Typically reports to a supervisor.
 
