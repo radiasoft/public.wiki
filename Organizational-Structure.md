@@ -17,9 +17,7 @@
     - Christopher Hall (Research Scientist)
 
   + Nathan Cook (Research Scientist) / Group Leader: Applied Physics
-    - Johan Carlsson (Principal Research Scientist)
     - Stephen Coleman (Research Scientist)
-    - Nicholas Goldring (Associate Research Scientist)
     - Xi Tan (Associate Research Scientist)
 
   + David Bruhwiler / Interim Group Leader: Theory
