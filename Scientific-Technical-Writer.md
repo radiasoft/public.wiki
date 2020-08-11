@@ -1,10 +1,10 @@
 ## Job Description
 
-The Scientific Technical Writer must effectively convey complex scientific concepts and software technologies to a broad audience. Writing and editing of text for websites, wiki pages, brochures, advertisements, software user manuals, social media postings, grant proposals, etc. Writing commercialization plans for grant proposals, which requires searches of relevant scientific literature, comprehension of business reports on emerging technologies, and effective communication with technical staff. Participation in marketing activities, including representation of RadiaSoft at technical conferences. Frequent collaboration with management, marketing vendors, product managers, scientific researchers and software developers. 
+The Scientific Technical Writer must effectively convey complex scientific concepts and software technologies to a broad audience. Quickly grasps complex technical concepts and makes them easily understandable in text and pictures. Works with internal teams to obtain an in-depth understanding of the product and the documentation requirements. Leads the establishment of style guidelines and standards for texts and illustrations. Designs, develops, plans, writes and edits content for websites, wiki pages, brochures, advertisements, software user manuals, social media postings, grant proposals, release notes, etc. Writes commercialization plans for grant proposals, which requires searches of relevant scientific literature, comprehension of business reports on emerging technologies, and effective communication with technical staff. 
 
-Requires a bachelor's degree and 3 years of experience in scientific technical writing.
+Participates in marketing activities, including representation of RadiaSoft at technical conferences. Creates and posts all social media for the company, creates content for company website (e.g. blogs, web page content), outreach/sales emails for the company. Sets-up, manages, and reports on data collection for company; analyze and improve SEO for company website; Works with website developer and Product Manager to design and improve company website with keen sense of the user experience and user journey. Frequent collaboration with management, marketing vendors, product managers, scientific researchers and software developers.
 
-Typically reports to a supervisor.
+Requires a bachelor’s degree and 3 years of experience in scientific technical writing. Typically reports to a supervisor. 
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
@@ -34,4 +34,4 @@ At least one example of a person with this job description can be found in the [
 
 5. Business Development
     - Contributes effectively to proposal preparation and submission.
-    - Contributes effectively to post-award activities for new business.
+    - Contributes effectively to activities aimed at acquiring new business.
