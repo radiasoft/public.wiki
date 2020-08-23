@@ -11,17 +11,17 @@
     - Remy Poore (Scientific Technical Writer)
     - Leslie Rosczyk (Accounting and HR Specialist)
 
-  + Jonathan Edelen (Research Scientist) / Group Leader: Automation
+  + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Callie Federer (Associate Research Scientist)
-    - Boaz Nash (Research Scientist)
     - Christopher Hall (Research Scientist)
+    - Boaz Nash (Research Scientist)
 
-  + Nathan Cook (Research Scientist) / Group Leader: Applied Physics
+  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Stephen Coleman (Research Scientist)
     - Xi Tan (Associate Research Scientist)
 
-  + David Bruhwiler / Interim Group Leader: Theory
-    - Dan T. Abell (Senior Research Scientist)
+  + David Bruhwiler (CEO) / Interim Group Leader: Theory
+    - Dan Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
     - Stephen Webb (Senior Research Scientist) / Associate Group Leader
 
