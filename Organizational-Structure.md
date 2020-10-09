@@ -5,25 +5,25 @@
     - Michael Keilman (Senior Software Developer)
     - Paul Moeller (Principal Software Developer)
 
-  + Paula Messamer (Product Manager) / Group Leader: Operations & Marketing
-    - Rebecca Cotter (Research Administrator)
-    - Joan Danver (Operations Manager)
-    - Remy Poore (Scientific Technical Writer)
-    - Leslie Rosczyk (Accounting and HR Specialist)
+  + David Skinner (Virtual COO)
 
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
-    - Callie Federer (Associate Research Scientist)
     - Christopher Hall (Research Scientist)
     - Boaz Nash (Research Scientist)
 
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Stephen Coleman (Research Scientist)
+    - Remy Poore (Scientific Technical Writer)
     - Xi Tan (Associate Research Scientist)
 
-  + David Bruhwiler (CEO) / Interim Group Leader: Theory
+  + Stephen Webb (Senior Research Scientist) / Group Leader: Theory
     - Dan Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
-    - Stephen Webb (Senior Research Scientist) / Associate Group Leader
+
+  + David Bruhwiler (CEO) / Interim Group Leader: Operations
+    - Rebecca Cotter (Research Administrator)
+    - Joan Danver (Operations Manager)
+    - Leslie Rosczyk (Accounting and HR Specialist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
