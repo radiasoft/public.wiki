@@ -21,6 +21,7 @@
     - Ilya Pogorelov (Senior Research Scientist)
 
   + David Bruhwiler (CEO) / Interim Group Leader: Operations
+    - Claudia Behnke (Accountant)
     - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
     - Leslie Rosczyk (Accounting and HR Specialist)
