@@ -5,8 +5,6 @@
     - Michael Keilman (Senior Software Developer)
     - Paul Moeller (Principal Software Developer)
 
-  + David Skinner (COO)
-
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
     - Boaz Nash (Research Scientist)
