@@ -11,7 +11,7 @@
 
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Stephen Coleman (Research Scientist)
-    - Remy Poore (Scientific Technical Writer)
+    - Remy Poore (Content Strategist)
     - Xi Tan (Associate Research Scientist)
 
   + Stephen Webb (Senior Research Scientist) / Group Leader: Theory
