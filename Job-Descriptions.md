@@ -12,3 +12,4 @@
 * [Research Scientist](https://github.com/radiasoft/public/wiki/Research-Scientist)
 * [Associate Research Scientist](https://github.com/radiasoft/public/wiki/Associate-Research-Scientist)
 * [Scientific Technical Writer](https://github.com/radiasoft/public/wiki/Scientific-Technical-Writer)
+* [Content Strategist](https://github.com/radiasoft/public/wiki/Content-Strategist)
