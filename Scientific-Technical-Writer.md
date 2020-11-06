@@ -6,7 +6,6 @@ Participates in marketing activities, including representation of RadiaSoft at t
 
 Requires a bachelor’s degree and 3 years of experience in scientific technical writing. Typically reports to a supervisor. 
 
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 ---
 ### Evaluation criteria:
