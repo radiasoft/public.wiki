@@ -4,14 +4,16 @@
     - Evan Carlin (Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Paul Moeller (Principal Software Developer)
+    - Kevin Bruhwiler (Software Developer)
 
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
     - Boaz Nash (Research Scientist)
+    - Jessie Hanson (Marketing Strategist)
 
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Stephen Coleman (Research Scientist)
-    - Remy Poore (Content Strategist)
+    - Abdourahmane Diaw (Research Scientist)
 
 
   + Stephen Webb (Senior Research Scientist) / Group Leader: Theory
