@@ -24,7 +24,6 @@
     - Claudia Behnke (Accountant)
     - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
-    - Leslie Rosczyk (Accounting and HR Specialist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
