@@ -1,7 +1,6 @@
 **RadiaSoft Mission & Ethical Principles**
 * [[Ethical Principles]]
 * [[Mission Statement]]
-* [[Values Statement]]
 
 **RadiaSoft Structure**
 * [[Organizational Structure]]
