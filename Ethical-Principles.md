@@ -1,8 +1,8 @@
-##RadiaSoft Statement of Ethical Principles
+## RadiaSoft Statement of Ethical Principles
 RadiaSoft employees work together to uphold these principles, holding each other accountable through our open Ethics Review Process. The technologies we develop can be used in the future for both good and bad, so we consider the potential applications of our work and encourage discussions of how our work could affect others. This is a challenging commitment that requires ongoing practice and sincere efforts to improve, with corresponding updates over time to this statement and to the supporting review process.
-###INTEGRITY
+### INTEGRITY
 We are honest and candid in our professional lives. We identify conflicts of interest and take appropriate action, even when confronted by personal, professional, social or economic pressures. When we cause harm, we take responsibility for our actions and work to improve in the future.
-###RESPECT
+### RESPECT
 We listen to and respect the opinions of others, working to communicate openly and directly. We maintain an awareness of the needs of others, and we act in a manner that the broader community will recognize as compassionate and just. We support each other in the event that any of us are disrespected, whether by parties inside or outside the company.
-###JUSTICE
+### JUSTICE
 We work to minimize the impact of our actions on natural resources and to meet the needs of the present without preventing future generations from meeting their own needs. It is our intent that RadiaSoft activities will be supportive of social justice for US citizens and for all citizens of the world. Our work includes the development of technologies to support national defense, energy production, medical research and basic science.
