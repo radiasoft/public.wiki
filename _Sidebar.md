@@ -1,4 +1,4 @@
-**RadiaSoft Mission & Values**
+**RadiaSoft Mission & Ethical Principles**
 * [[Ethical Principles]]
 * [[Mission Statement]]
 * [[Values Statement]]
