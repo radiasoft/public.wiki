@@ -6,39 +6,33 @@
 
 **_In addition to the above general description, the following text applies:_**
 
-Primary responsibilities include executing technical work for contracts and assisting in reports and presentations. Leverages existing expertise to contribute to at least one aspect of a project, but is expected to learn complementary technical skills or scientific background as needed. Works under supervision or in a group environment. May submit their own proposals, with assistance from others.  Communicates frequently and effectively with their supervisor and colleagues.
+Primary responsibilities include executing technical work on projects, and assisting with  report writing and presentations. 
+Leverages existing expertise to contribute to at least one aspect of a project, but is expected to learn complementary technical skills or scientific background as needed. Works under supervision or in a group environment. May submit funding  proposals, with assistance from others.  Communicates, and collaborates frequently and effectively with their supervisor and colleagues.
 
-Requires a PhD in the field or in a related area. Alternatively, the PhD requirement can be satisfied with an MS and 3 years of experience.
+Typically requires a PhD in the field or in a related area. Alternatively, the PhD requirement can be satisfied with an MS and 3 years of experience.
  
-Typically reports to a supervisor.
-
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 ***
 ### Evaluation criteria:
 
 1. Technical Performance
-    - At least one technical contribution within the past year was exceptional and amazing.
-    - Consistently completes assignments accurately and on time.
-    - Rapidly develops knowledge, expertise and capabilities in new technical areas.
-    - Has made a contribution that was above and beyond the job description.
+ - Completes assignments accurately and on time.
+ - Developed technical expertise in at least one new area.
+ - Made a significant technical contribution to one project.
 
 2. Communication and Teamwork
-    - Communicates effectively within the company
-    - I enjoy working with this person.
-    - Collaborates effectively on a variety of projects.
-    - Always ready to help others with a positive attitude.
+ - Effectively communicates progress on tasks with the project PI
+ - As a PI, I look forward to having this person work on my project
+ - As a contributor, I look forward to working with this person on a project
 
 3. Leadership
-    - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
-    - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
+ - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
+ - Demonstrates several [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
 
-4. Impact and Influence
-    - Has published one or more articles in the past year in refereed journals, conference proceedings or other forums (partial credit for articles that were recently submitted).
-    - Has presented one or more excellent talks or posters at conferences or workshops, for RadiaSoft customers or in other forums.
-    - Contributes to the development or improvement of one or more RadiaSoft websites, brochures, logos or other marketing materials.
+4. Community Engagement
+ - Made significant technical contribution to at least one peer-reviewed paper OR
+ - Presented technical results in at least one of a conference, workshop, or webinar
 
 5. Business Development
-    - Contributes effectively to proposal preparation and submission.
-    - Contributes effectively to post-award activities for new business.
-    - Generates leads for new business and otherwise helps to increase sales.
+ - Contributed to writing at least one proposal.
