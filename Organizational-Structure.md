@@ -15,12 +15,11 @@
     - Stephen Coleman (Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
 
-
   + Stephen Webb (Senior Research Scientist) / Group Leader: Theory
     - Dan Abell (Senior Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
 
-  + David Bruhwiler (CEO) / Interim Group Leader: Operations
+  + Operations 
     - Claudia Behnke (Accountant)
     - Rebecca Cotter (Research Administrator)
     - Joan Danver (Operations Manager)
