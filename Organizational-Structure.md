@@ -21,7 +21,7 @@
 
   + Operations 
     - Claudia Behnke (Accountant, reports to Rob Nagler)
-    - Rebecca Cotter (Research and HR Administrator, reports to Stephen Webb)
+    - Rebecca Cotter (Research and HR Administrator, reports to Nathan Cook)
     - Joan Danver (Operations Manager, reports to Jonathan Edelen)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
