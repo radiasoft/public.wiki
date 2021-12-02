@@ -8,16 +8,14 @@
 
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
-    - Boaz Nash (Research Scientist)
     - Jessie Hanson (Marketing Strategist)
+    - Boaz Nash (Research Scientist)
+    - Ilya Pogorelov (Senior Research Scientist)
 
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Stephen Coleman (Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
-
-  + Stephen Webb (Senior Research Scientist) / Group Leader: Theory
     - Dan Abell (Senior Research Scientist)
-    - Ilya Pogorelov (Senior Research Scientist)
 
   + Operations 
     - Claudia Behnke (Accountant, reports to Rob Nagler)
