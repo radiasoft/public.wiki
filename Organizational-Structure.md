@@ -6,18 +6,18 @@
     - Paul Moeller (Principal Software Developer)
     - Kevin Bruhwiler (Software Developer)
 
+  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
+    - Dan Abell (Senior Research Scientist)
+    - Stephen Coleman (Research Scientist)
+    - Abdourahmane Diaw (Research Scientist)
+
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
     - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
 
-  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
-    - Dan Abell (Senior Research Scientist)
-    - Stephen Coleman (Research Scientist)
-    - Abdourahmane Diaw (Research Scientist)
-
-  + Operations 
+  + Operations group
     - Claudia Behnke (Accountant), reports to Rob Nagler
     - Rebecca Cotter (Research and HR Administrator), reports to Nathan Cook
     - Joan Danver (Operations Manager), reports to Jonathan Edelen
