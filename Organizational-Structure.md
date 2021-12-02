@@ -13,9 +13,9 @@
     - Ilya Pogorelov (Senior Research Scientist)
 
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
+    - Dan Abell (Senior Research Scientist)
     - Stephen Coleman (Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
-    - Dan Abell (Senior Research Scientist)
 
   + Operations 
     - Claudia Behnke (Accountant, reports to Rob Nagler)
