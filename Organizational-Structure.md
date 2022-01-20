@@ -2,8 +2,9 @@
 
   + Robert Nagler (CTO) / Group Leader: Software
     - Kevin Bruhwiler (Software Developer)
-    - Evan Carlin (Software Developer)
+    - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
+    - Gurhar Khalsa (Software Developer)
     - Paul Moeller (Principal Software Developer)
 
   + Operations group
