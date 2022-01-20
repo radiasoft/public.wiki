@@ -6,6 +6,7 @@
     - Michael Keilman (Senior Software Developer)
     - Gurhar Khalsa (Software Developer)
     - Paul Moeller (Principal Software Developer)
+    - Raven O'Rourke (Software Developer)
 
   + Operations group
     - Claudia Behnke (Accountant), reports to Robert Nagler
