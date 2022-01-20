@@ -17,7 +17,7 @@
     - Dan Abell (Senior Research Scientist)
     - Stephen Coleman (Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
-    - Joshua Einstein-Curtis (Senior Research Scientist)
+    - Joshua Einstein-Curtis (Senior Electrical Engineer)
 
   + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
