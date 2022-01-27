@@ -16,6 +16,12 @@
 ### Italian
     Basta
     Frasca
+ 
 
 ### Pizza
     Pizzeria Locale
+    Rosalie's Pizza
+
+### Bakeries / Coffee 
+    Babettes
+    Beleza
