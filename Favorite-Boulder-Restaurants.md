@@ -2,16 +2,24 @@
     Babettes
     Beleza
 
+### Breweries
+    Avery
+    Mountain Sun / Southern Sun
+    Primitive
+    Westbound and Down
+    
+
 ### Farm-to-Table
     Bramble & Hare
-    The Kitchen
     Black Cat
+    The Kitchen
+
 
 ### Italian / Pizza
     Basta
     Frasca
-    Pizzeria Locale
     Rosalie's Pizza
+    Pizzeria Locale
 
 ### Seafood
     Jax Fish House
@@ -20,6 +28,7 @@
     Sushi Zanmai
 
 ### Traditional Japanese
-    Izakaya
     Amu
+    Izakaya
+
 
