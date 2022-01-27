@@ -7,11 +7,9 @@
     The Kitchen
     Black Cat
 
-### Italian
+### Italian / Pizza
     Basta
     Frasca
- 
-### Pizza
     Pizzeria Locale
     Rosalie's Pizza
 
