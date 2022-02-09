@@ -1,7 +1,6 @@
 * David Bruhwiler (President and CEO)
 
   + Robert Nagler (CTO) / Group Leader: Software
-    - Kevin Bruhwiler (Consultant)
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Gurhar Khalsa (Software Developer)
