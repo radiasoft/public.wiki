@@ -2,7 +2,7 @@
 
 **_Please read the following:_** 
 
-[Base Job Description (common to all RadiaSoft scientists and engineers)](https://github.com/radiasoft/public/wiki/all-scientists)
+[Base Job Description (common to all RadiaSoft scientists and engineers)](https://github.com/radiasoft/public/wiki/all-scientists-and-engineers)
 
 **_In addition to the above general description, the following text applies:_**
 
