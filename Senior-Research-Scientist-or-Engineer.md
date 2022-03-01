@@ -34,9 +34,9 @@ At least one example of a person with this job description can be found in the [
  * Lead the publication of at least one peer-reviewed paper AND 
  * Presented technical results in more than one conference or workshop
  * Participated in one or more of the following: 
- - Refereeing multiple peer-reviewed manuscripts
- - Community activities, such as co-organizing a workshop, participating on an external committee or review panel
- - Refereeing at least one funding proposal
+ ** Refereeing multiple peer-reviewed manuscripts
+ ** Community activities, such as co-organizing a workshop, participating on an external committee or review panel
+ ** Refereeing at least one funding proposal
 
 5. Business Development
  * Submitted at least one well-reviewed proposal.
