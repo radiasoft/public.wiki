@@ -2,7 +2,7 @@
 
 **_Please read the following:_** 
 
-[Base Job Description (common to all RadiaSoft scientists)](https://github.com/radiasoft/public/wiki/all-scientists)
+[Base Job Description (common to all RadiaSoft scientists and engineers)](https://github.com/radiasoft/public/wiki/all-scientists-and-engineers)
 
 Leverages a broad knowledge base to contribute to multiple projects, while continuing to develop new skills. Takes initiative in developing new proposal ideas, and may submit their own proposals. Communicates and collaborates effectively with their supervisor and colleagues.
 
