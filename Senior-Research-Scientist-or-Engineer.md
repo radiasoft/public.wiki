@@ -31,17 +31,17 @@ At least one example of a person with this job description can be found in the [
  - I feel comfortable asking this person for advice or guidance when I'm trying to make a decision.
 
 4. Community Engagement
- - Lead the publication of at least one peer-reviewed paper AND 
- - Presented technical results in more than one conference or workshop
- - Participated in one or more of the following:
- -- Refereeing multiple peer-reviewed manuscripts
- -- Community activities, such as co-organizing a workshop, participating on an external committee or review panel
- -- Refereeing at least one funding proposal
+ * Lead the publication of at least one peer-reviewed paper AND 
+ * Presented technical results in more than one conference or workshop
+ * Participated in one or more of the following: 
+ - Refereeing multiple peer-reviewed manuscripts
+ - Community activities, such as co-organizing a workshop, participating on an external committee or review panel
+ - Refereeing at least one funding proposal
 
 5. Business Development
- - Submitted at least one well-reviewed proposal.
- - If successful PI on proposals, supported contracting and other post-award efforts
- - Supported at least one other PI in their proposal submission.
- - Generates leads for new business and otherwise helps to increase sales.
- - Contributed to one or more RadiaSoft marketing activities, including blog posts, webinars, science talks, or alternative outreach exercises. 
+ * Submitted at least one well-reviewed proposal.
+ * If successful PI on proposals, supported contracting and other post-award efforts
+ * Supported at least one other PI in their proposal submission.
+ * Generates leads for new business and otherwise helps to increase sales.
+ * Contributed to one or more RadiaSoft marketing activities, including blog posts, webinars, science talks, or alternative outreach exercises. 
 
