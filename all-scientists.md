@@ -4,4 +4,4 @@ Performs research in a variety of domains, which may include: machine learning, 
 Language specific to each scientist job title can be found here:
 * [Senior Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Senior-Research-Scientist-or-Engineer)
 * [Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Research-Scientist-or-Engineer)
-* [Associate Research Scientist](https://github.com/radiasoft/public/wiki/Associate-Research-Scientist)
+* [Associate Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Associate-Research-Scientist-or-Engineer)
