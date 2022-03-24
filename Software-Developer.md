@@ -1,6 +1,6 @@
 ## Job Description
 
-Primary responsibility is to designs, implements, reviews, and maintains software, which may include Sirepo, tests, third party, DevOps, scientific, and internal applications. May also administer systems, discuss architecture, test interactively, and give webinars.
+Primary responsibility is to designs, implements, reviews, and maintains software, which may include Sirepo, tests, third party, DevOps, scientific, and internal applications. May also administer systems, discuss architecture, test interactively, support scientists and customers, and give webinars.
 
 Requires a bachelor's degree.
 
