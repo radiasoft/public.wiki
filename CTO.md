@@ -1,11 +1,10 @@
 ## Job Description
-Responsible for software quality and reliability throughout the organization. Defines procedures for developing, releasing and maintaining software applications and associated products in support of business needs. Leads and directs the work of the software team. Ensures that the data management plan is implemented for all company projects. Oversees maintenance and operation of all computing facilities. Recruits and retains world class software developers and maintains a challenging and rewarding work environment. Because RadiaSoft is a small business, the CTO must also play the role of a [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer), although this situation is evolving as the company grows.
 
-Requires an MS in computer science, with 10 years of experience in software development and cloud computing. In addition, the position requires 5 years management experience.
+Responsible for software quality and reliability throughout the organization. Defines procedures for developing, releasing and maintaining software applications and associated products in support of business needs. Leads and directs the work of the software team. Ensures that the data management plan is implemented for all company projects. Oversees maintenance and operation of all computing facilities. Recruits and retains software developers and maintains a challenging and rewarding work environment. Because RadiaSoft is a small business, the CTO must also play the role of a [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer), although this situation is evolving as the company grows.
+
+Requires an BS in computer science, with 10 years of experience in software development. In addition, the position requires 5 years experience as a supervisor.
 
 Reports to the CEO.
-
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 ***
 
