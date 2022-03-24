@@ -1,16 +1,8 @@
 ## Job Description
 
-Designs, modifies, develops, writes, and implements software applications.
-Supports and/or installs software applications and operating systems.
-Participates in the testing process through test review and analysis,
-test witnessing, and certification of software.
-A significant degree of creativity is expected.
+Primary responsibility is to designs, implements, reviews, and maintains software, which may include Sirepo, tests, third party, DevOps, scientific, and internal applications. May also administer systems, discuss architecture, test interactively, and give webinars.
 
-Requires a bachelor's degree and and at least one year of experience.
-
-Typically reports to a supervisor.
-
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+Requires a bachelor's degree.
 
 ***
 ## Evaluation criteria:
