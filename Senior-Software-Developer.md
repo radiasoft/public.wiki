@@ -1,6 +1,6 @@
 ## Job Description
 
-Primary responsibility is similar to [[Software Developer]]. Mentors other Software Developers.
+Primary responsibility is similar to [[Software Developer]]. Mentors and provides technical oversight of other Software Developers.
 
 Requires a bachelor's degree and 4 years of experience.
 
