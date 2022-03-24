@@ -1,12 +1,10 @@
 ## Job Description
 
-Responsible for all aspects of company financials and their administration. Maintains bookkeeping and accounting practices compliant with federal and state regulations. Administrator of company human resource related activities. Communicates frequently and effectively with all company staff.
+Responsible for all aspects of company financials and their administration. Maintains bookkeeping and accounting practices compliant with federal and state regulations. Communicates frequently and effectively with all company staff. Communicates with external auditors and Certified Public Accountants as necessary. Presents business results and plan performance to leadership, providing insights and analysis of performance drivers.
+
+Requires strong quantitative and analytical skills combined with solid business and financial acumen.
 
 Requires a bachelor degree and 6 years experience.
-
-Typically reports to a supervisor.
-
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 ---
 ### Evaluation criteria:
