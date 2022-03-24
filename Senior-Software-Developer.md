@@ -1,18 +1,8 @@
 ## Job Description
 
-Designs, modifies, develops, writes, and implements software applications.
-Supports and/or installs software applications and operating systems.
-Participates in the testing process through test review and analysis,
-test witnessing, and certification of software.
-Provides technical support to project team members.
-Communicates regularly and effectively to others within the company.
-A significant degree of creativity is expected.
+Primary responsibility is similar to [[Software Developer]]. Mentors other Software Developers.
 
-This position requires a bachelor's degree and 5 years of experience.
-
-Typically reports to a supervisor.
-
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+Requires a bachelor's degree and 4 years of experience.
 
 ***
 ## Evaluation criteria:
