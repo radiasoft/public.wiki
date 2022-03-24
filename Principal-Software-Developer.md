@@ -1,19 +1,8 @@
 ## Job Description
 
-Designs, modifies, develops, writes, and implements software applications/operating systems.
-Directs the testing process and coordinates team members.
-Provides technical support to project team members.
-Provides consultation on complex projects and is known to be a top-level contributor/specialist.
-Communicates regularly and effectively to others within the company.
-Consistently demonstrates both efficiency and creativity in solving problems.
-Is viewed as a mentor and a primary contributor by other members of the software team.
+Primary responsibility is same as [[Senior Software Developer]]. Leads architectural discussions, gathers requirements, and plans projects. 
 
-Requires a bachelors degree and 10 years of experience.
-#### *The title of Principal Software Developer is considered to be a significant honor at RadiaSoft.*
-
-Typically reports to a company executive.
-
-At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+Requires a bachelor's degree and 8 years of experience.
 
 ***
 ## Evaluation criteria:
