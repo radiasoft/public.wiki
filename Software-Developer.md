@@ -27,3 +27,21 @@ Requires a bachelor's degree.
     - Contributes to one or more workshops, tutorials, reviews, or other activities involving company software.
     - Polite, professional, prompt interactions on GitHub
     - Public contributions to the open source community as a RadiaSoft employee
+
+1. Technical Performance
+   * Completed assignments accurately and on time.
+   * Developed technical expertise in at least one new area.
+   * Made a significant technical contribution to one project.
+
+2. Communication and Teamwork
+   * Effectively communicates progress on tasks with the project PI
+   * As a PI, I look forward to having this person work on my project
+   * As a contributor, I look forward to working with this person on a project
+
+3. Community Engagement
+   * Made significant technical contribution to at least one peer-reviewed paper OR
+   * Presented technical results in at least one of a conference or workshop
+
+4. Business Development
+   * Contributed to writing at least one proposal.
+   * Contributed to one or more RadiaSoft marketing activities, including blog posts, webinars, science talks, or alternative outreach exercises. 
