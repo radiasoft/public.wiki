@@ -10,6 +10,4 @@
 * [Senior Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Senior-Research-Scientist-or-Engineer)
 * [Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Research-Scientist-or-Engineer)
 * [Associate Research Scientist or Engineer](https://github.com/radiasoft/public/wiki/Associate-Research-Scientist-or-Engineer)
-* [Scientific Technical Writer](https://github.com/radiasoft/public/wiki/Scientific-Technical-Writer)
-* [Content Strategist](https://github.com/radiasoft/public/wiki/Content-Strategist)
 * [Marketing Strategist](https://github.com/radiasoft/public/wiki/Marketing-Strategist)
