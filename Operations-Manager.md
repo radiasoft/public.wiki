@@ -1,10 +1,8 @@
 ## Job Description
 
-Responsible for project management and coordination with accounting and scientific personnel and with RadiaSoft management. Assists scientists and other personnel in submitting proposals and complying with rules of contracts and grants. Administrates and reviews contracts. Communicates frequently and effectively with all company staff.
+Responsible for project management and coordination with accounting, scientific and software personnel, and RadiaSoft management. Administrates and reviews contracts. Assists company personnel in proposal submission, contract and grants compliance, and other company processes. Communicates frequently and effectively with all company staff.
 
-Requires a masters degree and 3 years of experience.
-
-Typically reports to a supervisor.
+Requires a master’s degree and 3 years of experience.
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
