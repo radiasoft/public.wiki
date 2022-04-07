@@ -1,10 +1,8 @@
 ## Job Description
 
-Responsible for administrative and office management duties, organization, and planning. Works with scientists and other personnel in proposal preparation and submission. Assists accounting with expenses, reimbursements, and other accounting requests. Communicates frequently and effectively with all company staff. Duties are varied and include work on special projects. 
+Administrator of company human resource related activities, including benefits and employee records. Responsible for coordinating with scientists and other personnel to ensure compliance during proposal preparation and submission. Responsible for administrative and office management duties, organization, and planning. Assists accounting with expenses, reimbursements, and other accounting requests. Communicates effectively with all company staff.
 
-Requires a bachelors degree and 3 years of experience.
-
-Typically reports to a supervisor.
+Requires a bachelor's degree and 3 years of experience.
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
