@@ -1,6 +1,6 @@
 ## Job Description
 
-Primary responsibility is same as [[Software Developer]]. Mentors and provides technical oversight of other Software Developers.
+Primary responsibilities include those of a [[Software Developer]]. In addition, mentors and provides technical oversight of other Software Developers.
 
 Requires a bachelor's degree and 4 years of experience.
 
