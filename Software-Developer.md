@@ -10,13 +10,13 @@ Requires a bachelor's degree.
 1. Technical Performance
     * Completed assignments accurately and on time.
     * Developed technical expertise in at least one new area.
-    * Made a significant technical contribution to one project.
+    * Made a notable technical contribution to at least one project.
 
 2. Communication and Teamwork
     * Effectively communicates progress on tasks with the project PI and Software Team.
     * Commits changes daily.
     * Reviews at least one PR per quarter.
-    * Contributes to technical discussions.
+    * Contributes effectively to technical discussions.
 
 3. Community Engagement
     * Polite, professional interactions on GitHub.
