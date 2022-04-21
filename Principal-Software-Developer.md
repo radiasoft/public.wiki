@@ -4,6 +4,8 @@ Primary responsibility is same as [[Senior Software Developer]]. Leads architect
 
 Requires a bachelor's degree and 8 years of experience.
 
+#### *The title of Principal Software Developer is considered to be a significant honor at RadiaSoft.*
+
 ***
 ## Evaluation criteria:
 
