@@ -23,6 +23,7 @@
     - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Research Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
+    - Matt Kilpatrick (Associate Research Scientist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
