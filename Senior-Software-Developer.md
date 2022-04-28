@@ -2,6 +2,8 @@
 
 Primary responsibilities include those of a [[Software Developer]]. In addition, mentors and provides technical oversight of other Software Developers.
 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
+
 Requires a bachelor's degree and 4 years of experience.
 
 ***
