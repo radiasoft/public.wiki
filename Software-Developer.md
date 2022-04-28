@@ -1,6 +1,8 @@
 ## Job Description
 
 Primary responsibility is to design, implement, review and maintain software, which may include Sirepo, tests, third party, DevOps, scientific, and internal applications. May also administer systems, discuss architecture, test interactively, support scientists and customers, and give webinars.
+ 
+At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
 Requires a bachelor's degree.
 
