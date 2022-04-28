@@ -8,6 +8,8 @@ Leverages a broad knowledge base to contribute to multiple projects, while conti
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
+Requires a master's degree.
+
 ***
 ### Evaluation criteria:
 
