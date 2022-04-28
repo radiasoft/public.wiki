@@ -16,7 +16,7 @@ At least one example of a person with this job description can be found in the [
 1. Technical Performance
    * Completed assignments accurately and on time.
    * Developed technical expertise in at least one new area.
-   * Made a significant technical contribution to at least one project.
+   * Made a notable technical contribution to at least one project.
 
 2. Communication and Teamwork
    * Effectively communicates progress on tasks with the project PI
