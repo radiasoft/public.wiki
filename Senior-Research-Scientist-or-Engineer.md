@@ -10,6 +10,8 @@ Is a prominent expert in a variety of the field's concepts, practices, and proce
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
+Requires a master's degree.
+
 ***
 ### Evaluation criteria:
 
