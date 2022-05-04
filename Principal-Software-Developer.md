@@ -11,14 +11,13 @@ Requires a bachelor's degree and 8 years of experience.
 
 1. Technical Performance
     * Completed assignments accurately and on time.
-    * Developed technical expertise in at least one new area.
-    * Made a notable technical contribution to at least two projects.
+    * Effectively explores and evaluates new technologies for company priorities.
+    * Leads team members to achieve notable technical contributions.
 
 2. Communication and Teamwork
-    * Effectively communicates progress on tasks with the project PI and Software Team.
-    * Commits changes daily.
-    * Reviews at least one PR per week.
-    * Leads and contributes effectively to technical discussions.
+    * Effectively communicates with the Software Team and company management.
+    * Mentors other team members.
+    * Effectively guides project planning and execution.
 
 3. Community Engagement
     * Polite, professional interactions on GitHub.
