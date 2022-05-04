@@ -17,7 +17,7 @@ Requires a bachelor's degree and 4 years of experience.
 2. Communication and Teamwork
     * Effectively communicates progress on tasks with the project PI and Software Team.
     * Commits changes daily.
-    * Reviews at least one PR per week.
+    * Mentors other team members.
     * Leads and contributes effectively to technical discussions.
 
 3. Community Engagement
