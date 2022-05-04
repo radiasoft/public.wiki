@@ -17,7 +17,7 @@ Requires a bachelor's degree.
 2. Communication and Teamwork
     * Effectively communicates progress on tasks with the project PI and Software Team.
     * Commits changes daily.
-    * Reviews at least one PR per quarter.
+    * Reviews at least one PR per month.
     * Contributes effectively to technical discussions.
 
 3. Community Engagement
