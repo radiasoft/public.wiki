@@ -1,8 +1,8 @@
 ## Job Description
 
-Responsible for software quality and reliability throughout the organization. Defines procedures for developing, releasing and maintaining software applications and associated products in support of business needs. Leads and directs the work of the software team. Ensures that the data management plan is implemented for all company projects. Oversees maintenance and operation of all computing facilities. Recruits and retains software developers and maintains a challenging and rewarding work environment. Because RadiaSoft is a small business, the CTO must also play the role of a [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer), although this situation is evolving as the company grows.
+Responsible for software quality and reliability throughout the organization. Defines procedures for developing, releasing and maintaining software applications and associated products in support of business needs. Leads and directs the work of the software team. Ensures that the data management plan is implemented for all company projects. Oversees maintenance and operation of all computing facilities. Recruits and retains software developers and maintains a challenging and rewarding work environment. The CTO also fills the role of a [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer).
 
-Requires an BS in computer science, with 10 years of experience in software development. In addition, the position requires 5 years experience as a supervisor.
+Requires a BS in computer science, with 10 years of experience in software development. In addition, the position requires 5 years experience as a supervisor.
 
 Reports to the CEO.
 
