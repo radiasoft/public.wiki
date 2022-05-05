@@ -17,32 +17,24 @@ At least one example of a person with this job description can be found in the [
 
 #### The CEO is evaluated by the Board of Managers, in addition to RadiaSoft personnel.
 
-1. Technical Performance
-    - Contributes effectively to new and existing revenue, resulting in growth of net income. 
-    - Contributes effectively to recruitment and retention of a world class team.
-    - Represents and communicates the RadiaSoft vision, both internally and externally.
+1. Leadership
+    * Inspires and supports other personnel to succeed in their roles.
+    * Supports and represents the RadiaSoft vision and ethical principles, both internally and externally.
+    * This person has mentored me or someone I know in the past year.
+    * I feel comfortable asking this person for guidance when trying to make a decision.
 
 2. Communication and Teamwork
-    - Helps to create a challenging, rewarding and equitable work environment for all employees.
-    - Communicates effectively within the company
-    - Collaborates effectively on a variety of projects.
+    * Helps to create a challenging, rewarding, friendly and equitable work environment for all employees.
+    * Communicates effectively within the company
+    * Collaborates effectively on a variety of projects.
 
-3. Leadership
-    - This person has mentored me or someone I know in the past year.
-    - I feel comfortable asking this person for guidance when trying to make a decision.
-
-4. Impact and Influence
+3. Impact and Influence
     - Effectively represents the company to all customers and collaborators (federal, corporate and academic)
     - Actively supports all marketing activities and incentivizes others to do the same.
-    - Incentivizes and enables employees to excel in their contribution to RadiaSoft impact and influence.
-    - Has published multiple articles in the past year in refereed journals, conference proceedings or other forums (partial credit for articles that were recently submitted).
-    - Has presented multiple excellent talks or posters at conferences or workshops, for RadiaSoft customers or in other forums.
-    - Has participated in community activities, such as organizing a workshop, participating on an external committee or review panel, or served as a peer-reviewer for scientific literature or federal proposals. 
+    - Has participated in community activities, such as organizing a workshop, participating on an external committee or review panel, or served as a peer-reviewer for scientific literature or federal proposals.
 
-5. Business Development
-    - Shows leadership in the exploration and development of new business areas.
-    - Incentivizes and enables employees to succeed at proposal preparation, submission and funding.
-    - Incentivizes and enables employees to succeed at other forms of customer acquisition.
-    - Takes a leadership role in proposal preparation and submission.
-    - Takes a leadership role in post-award activities for new business.
-    - Generates leads for new business in both industry and academia.
+4. Business Development
+    * Works with the management team to develop new sources of revenue.
+    * Incentivizes and enables employees to succeed at proposal preparation, submission and funding.
+    * Takes a leadership role in proposal preparation and submission.
+    * Takes a leadership role in post-award activities for new business.
