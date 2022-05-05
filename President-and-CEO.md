@@ -2,7 +2,7 @@
 Leads the organization in all respects, focusing on the following top 3 priorities:
 1. Develops new and existing sources of revenue that lead to annual growth of income.
 2. Recruits and retains world class employees with a challenging and rewarding work environment.
-3. Defines and effectively communicates the [RadiaSoft vision](https://github.com/radiasoft/public/wiki/Mission-Statement) and [company values](https://github.com/radiasoft/public/wiki/Values-Statement).
+3. Defines and effectively communicates the [RadiaSoft vision](https://github.com/radiasoft/public/wiki/Mission-Statement) and [ethical principles](https://github.com/radiasoft/public/wiki/Ethical-Principles).
 
 Responsible for company policies, objectives and initiatives with regard to business development, scientific discovery, R&D, product development, marketing and sales, human resources, and customer satisfaction. Ensures that R&D activities will maintain RadiaSoft's competitive position and profitability. Has a high-level understanding of scientific R&D, engineering principles and software development. Collaborates effectively with the CTO, the Product Manager, all senior supervisory personnel, as well as operations, accounting and HR leads. Because RadiaSoft is a small business, the President/CEO must also play the role of a [Principal Research Scientist](https://github.com/radiasoft/public/wiki/Principal-Research-Scientist), although this situation is evolving as the company grows.
 
