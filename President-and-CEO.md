@@ -1,12 +1,12 @@
 ## Job Description
-Leads the organization in all respects, focusing on the following top 3 priorities:
-1. Develops new and existing sources of revenue that lead to annual growth of income.
-2. Recruits and retains world class employees with a challenging and rewarding work environment.
-3. Defines and effectively communicates the [RadiaSoft vision](https://github.com/radiasoft/public/wiki/Mission-Statement) and [ethical principles](https://github.com/radiasoft/public/wiki/Ethical-Principles).
+The CEO is responsible for providing strategic, financial and operational leadership for the company. Works with the management team to successfully address these 3 top priorities:
+1. Develop new and existing sources of revenue that lead to annual growth of income.
+2. Recruit and retain world class employees with a challenging and rewarding work environment.
+3. Define, communicate and pursue the [RadiaSoft vision](https://github.com/radiasoft/public/wiki/Mission-Statement) and [ethical principles](https://github.com/radiasoft/public/wiki/Ethical-Principles).
 
-Responsible for company policies, objectives and initiatives with regard to business development, scientific discovery, R&D, product development, marketing and sales, human resources, and customer satisfaction. Ensures that R&D activities will maintain RadiaSoft's competitive position and profitability. Has a high-level understanding of scientific R&D, engineering principles and software development. Collaborates effectively with the CTO, the Product Manager, all senior supervisory personnel, as well as operations, accounting and HR leads. Because RadiaSoft is a small business, the President/CEO must also play the role of a [Principal Research Scientist](https://github.com/radiasoft/public/wiki/Principal-Research-Scientist), although this situation is evolving as the company grows.
+Responsible for company policies, objectives and initiatives with regard to business development, scientific discovery, R&D, product development, marketing and sales, human resources, and customer satisfaction. Ensures that R&D activities will maintain RadiaSoft's competitive position and profitability. Has a high-level understanding of scientific R&D, engineering principles and software development. Collaborates effectively with the CTO, the Product Manager, all senior supervisory personnel, as well as operations, accounting and HR leads.
 
-Requires a PhD in the physical sciences, engineering, computer science or a related field, with 10 years of R&D success, a corresponding record of publications and invited presentations, and a strong international reputation. In addition, the position requires 5 years experience in corporate management.
+Requires an MS, MBA or PhD, with 10 years of industry experience and 5 years of corporate management.
 
 Reports to the RadiaSoft Board of Managers
 
