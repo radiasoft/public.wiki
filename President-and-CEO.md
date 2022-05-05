@@ -21,22 +21,14 @@ At least one example of a person with this job description can be found in the [
     - Contributes effectively to new and existing revenue, resulting in growth of net income. 
     - Contributes effectively to recruitment and retention of a world class team.
     - Represents and communicates the RadiaSoft vision, both internally and externally.
-    - Rapidly develops knowledge, expertise and capabilities in new technical areas
-    - Multiple exceptional or amazing technical contributions within the past year.
-    - Consistently completes assignments accurately and on time.
 
 2. Communication and Teamwork
     - Helps to create a challenging, rewarding and equitable work environment for all employees.
     - Communicates effectively within the company
     - Collaborates effectively on a variety of projects.
-    - I enjoy working with this person.
-    - Always ready to help others with a positive attitude.
 
 3. Leadership
-    - Exemplifies [RadiaSoft values](https://github.com/radiasoft/public/wiki/Values-Statement) in everything they do.
-    - Creates a work environment where RadiaSoft employees feel empowered to demonstrate leadership.
     - This person has mentored me or someone I know in the past year.
-    - Demonstrates all [RadiaSoft leadership characteristics](https://github.com/radiasoft/public/wiki/Leadership-Characteristics).
     - I feel comfortable asking this person for guidance when trying to make a decision.
 
 4. Impact and Influence
