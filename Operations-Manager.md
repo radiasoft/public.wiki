@@ -10,10 +10,10 @@ At least one example of a person with this job description can be found in the [
 ### Evaluation criteria:
 
 1. Technical Performance
-  - Products exhibit a high attention to detail.
-  - Consistently meets both internal and external deadlines.
-  - Rapidly develops knowledge, expertise, and capabilities in new areas.
-  - Contributions above and beyond the job description.
+    - Products exhibit a high attention to detail.
+    - Consistently meets both internal and external deadlines.
+    - Rapidly develops knowledge, expertise, and capabilities in new areas.
+    - Contributions above and beyond the job description.
 
 
 2. Communication and Teamwork
