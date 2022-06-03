@@ -1,7 +1,7 @@
 * David Bruhwiler (CEO)
   + Robert Nagler (CTO)
   + Jonathan Edelen (President)
-
+***
   + Robert Nagler (CTO) / Leader: Software
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
