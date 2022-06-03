@@ -2,7 +2,7 @@
   + Robert Nagler (CTO)
   + Jonathan Edelen (President)
 ***
-  + Robert Nagler (CTO) / Leader: Software
+  + Robert Nagler (CTO) / Group Leader: Software
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Gurhar Khalsa (Software Developer)
