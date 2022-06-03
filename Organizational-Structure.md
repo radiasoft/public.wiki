@@ -1,24 +1,26 @@
-* David Bruhwiler (President and CEO)
+* David Bruhwiler (CEO)
+  + Robert Nagler (CTO)
+  + Jonathan Edelen (President)
 
-  + Robert Nagler (CTO) / Group Leader: Software
+  + Robert Nagler (CTO) / Leader: Software
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Gurhar Khalsa (Software Developer)
     - Paul Moeller (Principal Software Developer)
     - Raven O'Rourke (Software Developer)
+    - Garret Sugarbaker (Software Developer)
 
-  + Operations group
-    - Claudia Behnke (Accountant), reports to Robert Nagler
-    - Rebecca Cotter (Research and HR Administrator), reports to Nathan Cook
-    - Joan Danver (Operations Manager), reports to Jonathan Edelen
+  + Jonathan Edelen (President) / Group Leader: Operations
+    - Claudia Behnke (Controller)
+    - Rebecca Cotter (Research and HR Administrator)
+    - Joan Danver (Operations Manager)
 
-  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
+  + Nathan Cook (Senior Research Scientist) / Group Leader: Advanced Development Programs
     - Dan Abell (Senior Research Scientist)
-    - Stephen Coleman (Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
     - Joshua Einstein-Curtis (Senior Electrical Engineer)
 
-  + Jonathan Edelen (Senior Research Scientist) / Group Leader: Automation
+  + Stephen Coleman (Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
     - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Research Scientist)
