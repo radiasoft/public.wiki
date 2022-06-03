@@ -3,10 +3,10 @@
   + Jonathan Edelen (President)
 ***
   + Robert Nagler (CTO) / Group Leader: Software
+    - Paul Moeller (Principal Software Developer)
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
     - Gurhar Khalsa (Software Developer)
-    - Paul Moeller (Principal Software Developer)
     - Raven O'Rourke (Software Developer)
     - Garret Sugarbaker (Software Developer)
 
