@@ -19,7 +19,7 @@
     - Rebecca Cotter (Research and HR Administrator)
     - Joan Danver (Operations Manager)
 
-  + Nathan Cook (Senior Research Scientist) / Group Leader: Advanced Development Programs
+  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Dan Abell (Senior Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
     - Joshua Einstein-Curtis (Senior Electrical Engineer)
