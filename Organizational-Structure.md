@@ -1,7 +1,11 @@
 * David Bruhwiler (CEO)
   + Robert Nagler (CTO)
   + Jonathan Edelen (President)
+    - Stephen Coleman (Group Leader)
+    - Nathan Cook (Group Leader)
+
 ***
+
   + Robert Nagler (CTO) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
     - Evan Carlin (Senior Software Developer)
