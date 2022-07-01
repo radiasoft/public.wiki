@@ -22,7 +22,8 @@
   + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
     - Dan Abell (Senior Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
-    - Joshua Einstein-Curtis (Senior Electrical Engineer)
+    - Joshua Einstein-Curtis (Senior Electrical Engineer)    
+    - Morgan Henderson (Associate Research Scientist)
 
   + Stephen Coleman (Research Scientist) / Group Leader: Automation
     - Christopher Hall (Research Scientist)
