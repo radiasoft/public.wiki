@@ -16,19 +16,19 @@
 
   + Jonathan Edelen (President) / Group Leader: Operations
     - Claudia Behnke (Controller)
-    - Rebecca Cotter (Research and HR Administrator)
-    - Joan Danver (Operations Manager)
+    - Rebecca Cotter (Senior Administrator)
+    - Joan Danver (Senior Operations Manager)
 
-  + Nathan Cook (Senior Research Scientist) / Group Leader: Applied Physics
+  + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
     - Dan Abell (Senior Research Scientist)
     - Abdourahmane Diaw (Research Scientist)
     - Joshua Einstein-Curtis (Senior Electrical Engineer)    
     - Morgan Henderson (Associate Research Scientist)
 
-  + Stephen Coleman (Research Scientist) / Group Leader: Automation
-    - Christopher Hall (Research Scientist)
+  + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
+    - Christopher Hall (Senior Scientist)
     - Jessie Hanson (Marketing Strategist)
-    - Boaz Nash (Research Scientist)
+    - Boaz Nash (Senior Project Scientist)
     - Ilya Pogorelov (Senior Research Scientist)
     - Matt Kilpatrick (Associate Research Scientist)
 
