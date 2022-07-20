@@ -35,4 +35,4 @@
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
-Group leaders are part of the management team, which meets weekly. Group leaders and project leaders with significant funding are required to participate in management training. RadiaSoft works with and highly recommends [Impact Management Systems, LLC](http://www.impactms.com/).
+Group leaders are part of the management team, which meets weekly. Group leaders and project leaders with significant funding are encouraged to participate in management training. RadiaSoft works with and highly recommends [Impact Management Systems, LLC](http://www.impactms.com/).
