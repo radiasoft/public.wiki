@@ -10,6 +10,7 @@
     - Paul Moeller (Principal Software Developer)
     - Evan Carlin (Senior Software Developer)
     - Michael Keilman (Senior Software Developer)
+    - Ben Gur (Software Developer)
     - Gurhar Khalsa (Software Developer)
     - Raven O'Rourke (Software Developer)
     - Garret Sugarbaker (Software Developer)
@@ -20,17 +21,17 @@
     - Joan Danver (Senior Operations Manager)
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
-    - Dan Abell (Senior Research Scientist)
-    - Abdourahmane Diaw (Research Scientist)
-    - Joshua Einstein-Curtis (Senior Electrical Engineer)    
-    - Morgan Henderson (Associate Research Scientist)
+    - Dan Abell (Senior Scientist)
+    - Abdourahmane Diaw (Scientist)
+    - Joshua Einstein-Curtis (Senior Engineer)    
+    - Morgan Henderson (Associate Scientist)
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
     - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Senior Project Scientist)
-    - Ilya Pogorelov (Senior Research Scientist)
-    - Matt Kilpatrick (Associate Research Scientist)
+    - Ilya Pogorelov (Senior Scientist)
+    - Matt Kilpatrick (Associate Scientist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
