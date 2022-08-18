@@ -22,7 +22,6 @@
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
     - Dan Abell (Senior Scientist)
-    - Abdourahmane Diaw (Scientist)
     - Joshua Einstein-Curtis (Senior Engineer)    
     - Morgan Henderson (Associate Scientist)
 
