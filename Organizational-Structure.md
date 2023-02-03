@@ -24,6 +24,7 @@
     - Dan Abell (Senior Scientist)
     - Joshua Einstein-Curtis (Senior Engineer)    
     - Morgan Henderson (Associate Scientist)
+    - Kathryn Wolfinger (Associate Scientist)
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
