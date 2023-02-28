@@ -1,8 +1,10 @@
 ## Job Description
-
-Administrator of company human resource related activities, including benefits and employee records. Responsible for coordinating with scientists and other personnel to ensure compliance during proposal preparation and submission. Responsible for administrative and office management duties, organization, and planning. Assists accounting with expenses, reimbursements, and other accounting requests. Communicates effectively with all company staff.
-
-Requires a bachelor's degree and 3 years of experience.
+This position provides leadership and a high level of expertise both in Human Resources and Pre/Post award grant administration. 
+The Senior Administrator will foster a healthy workplace by ensuring HR procedures run smoothly at all times. The Senior Administrator is the first point of contact for all HR-related inquiries within the company.  Specific tasks include handling employment records and contracts, recruiting, new employee onboarding and benefit enrollments.
+ 
+This position will collaborate closely with management to implement human resource strategies and practices to meet company goals. A good understanding of the HR cycle from recruitment to labor legislation are needed. 
+The Senior Administrator leads the proposal submission process, working with all team members to ensure compliance with all agency submission requirements. The Senior Administrator compiles and evaluates all proposal elements for compliance and accuracy prior to submission. This position provides guidance and expertise to team members on a wide variety of grant and proposal related issues. Leads post-award contract negotiations on non-subcontract awards. 
+This position communicates regularly with all members of the company.   
 
 At least one example of a person with this job description can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
