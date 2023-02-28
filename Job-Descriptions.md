@@ -2,7 +2,7 @@
 * [CTO](https://github.com/radiasoft/public/wiki/CTO)
 * [Operations Manager](https://github.com/radiasoft/public/wiki/Operations-Manager)
 * [Accountant](https://github.com/radiasoft/public/wiki/Accountant)
-* [Research & HR Administrator](https://github.com/radiasoft/public/wiki/Research-&-HR--Administrator)
+* [Senior Administrator](https://github.com/radiasoft/public/wiki/Senior-Administrator)
 * [Marketing Strategist](https://github.com/radiasoft/public/wiki/Marketing-Strategist)
 * [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer)
 * [Senior Software Developer](https://github.com/radiasoft/public/wiki/Senior-Software-Developer)
