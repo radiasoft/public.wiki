@@ -1,6 +1,6 @@
 * [President/CEO](https://github.com/radiasoft/public/wiki/President-and-CEO)
 * [CTO](https://github.com/radiasoft/public/wiki/CTO)
-* [Operations Manager](https://github.com/radiasoft/public/wiki/Operations-Manager)
+* [Senior Operations Manager](https://github.com/radiasoft/public/wiki/Senior-Operations-Manager)
 * [Accountant](https://github.com/radiasoft/public/wiki/Accountant)
 * [Senior Administrator](https://github.com/radiasoft/public/wiki/Senior-Administrator)
 * [Marketing Strategist](https://github.com/radiasoft/public/wiki/Marketing-Strategist)
