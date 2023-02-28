@@ -4,8 +4,6 @@ Responsible for all aspects of company financials and their administration. Main
 
 Requires strong quantitative and analytical skills combined with solid business and financial acumen.
 
-Requires a bachelor degree and 6 years experience.
-
 ---
 ### Evaluation criteria:
 
