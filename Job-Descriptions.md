@@ -7,6 +7,7 @@
 * [Principal Software Developer](https://github.com/radiasoft/public/wiki/Principal-Software-Developer)
 * [Senior Software Developer](https://github.com/radiasoft/public/wiki/Senior-Software-Developer)
 * [Software Developer](https://github.com/radiasoft/public/wiki/Software-Developer)
+* [Lead Project Scientist](https://github.com/radiasoft/public/wiki/Lead-Project-Scientist)
 * [Principal Scientist](https://github.com/radiasoft/public/wiki/Principal-Scientist)
 * [Principal Engineer](https://github.com/radiasoft/public/wiki/Principal-Engineer)
 * [Senior Project Scientist](https://github.com/radiasoft/public/wiki/Senior-Project-Scientist)
