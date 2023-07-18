@@ -13,8 +13,7 @@
     - Ben Gur (Software Developer)
     - Gurhar Khalsa (Software Developer)
     - Raven O'Rourke (Software Developer)
-    - Garret Sugarbaker (Software Developer)
-
+   
   + Jonathan Edelen (President) / Group Leader: Operations
     - Claudia Behnke (Controller)
     - Rebecca Cotter (Senior Administrator)
