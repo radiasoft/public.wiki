@@ -29,7 +29,6 @@
     - Christopher Hall (Senior Scientist)
     - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Senior Project Scientist)
-    - Ilya Pogorelov (Senior Scientist)
     - Matt Kilpatrick (Associate Scientist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
