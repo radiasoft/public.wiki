@@ -9,8 +9,6 @@
 
   + Evan Carlin (Senior Software Developer) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
-    - Michael Keilman (Senior Software Developer)
-    - Ben Gur (Software Developer)
     - Gurhar Khalsa (Software Developer)
     - Raven O'Rourke (Software Developer)
    
@@ -27,7 +25,6 @@
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
-    - Jessie Hanson (Marketing Strategist)
     - Boaz Nash (Senior Project Scientist)
     - Matt Kilpatrick (Associate Scientist)
 
