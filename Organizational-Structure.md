@@ -18,7 +18,6 @@
     - Joan Danver (Senior Operations Manager)
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
-    - Dan Abell (Senior Scientist)
     - Joshua Einstein-Curtis (Senior Engineer)    
     - Morgan Henderson (Associate Scientist)
     - Kathryn Wolfinger (Associate Scientist)
