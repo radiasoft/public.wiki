@@ -9,7 +9,6 @@
 
   + Evan Carlin (Senior Software Developer) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
-    - Gurhar Khalsa (Software Developer)
     - Raven O'Rourke (Software Developer)
    
   + Jonathan Edelen (President) / Group Leader: Operations
@@ -24,7 +23,6 @@
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
-    - Boaz Nash (Senior Project Scientist)
     - Matt Kilpatrick (Associate Scientist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
