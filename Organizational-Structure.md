@@ -9,11 +9,9 @@
 
   + Evan Carlin (Senior Software Developer) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
-    - Raven O'Rourke (Software Developer)
    
   + Jonathan Edelen (President) / Group Leader: Operations
     - Claudia Behnke (Controller)
-    - Rebecca Cotter (Senior Administrator)
     - Joan Danver (Senior Operations Manager)
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
