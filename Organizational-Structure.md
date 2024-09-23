@@ -21,7 +21,6 @@
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
-    - Matt Kilpatrick (Associate Scientist)
 
 Additional information can be found in the [Employee Bios](https://www.radiasoft.net/about/ourstaff/).
 
