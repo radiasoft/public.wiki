@@ -1,1 +1,1 @@
-RadiaSoft applies machine learning techniques and wide-ranging expertise to solve the most challenging technical problems. Our open source software brings high-performance computing to the cloud, helping our customers around the world.
+Through AI/ML and edge computing, RadiaSoft embeds physics in the control system for experiments and user facilities. Our open source technologies bring efficient, robust solutions to customers facing difficult software challenges.
