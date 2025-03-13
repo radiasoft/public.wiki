@@ -16,7 +16,6 @@
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
     - Joshua Einstein-Curtis (Senior Engineer)    
-    - Morgan Henderson (Associate Scientist)
     - Kathryn Wolfinger (Associate Scientist)
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
