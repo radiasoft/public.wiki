@@ -1,17 +1,16 @@
 * David Bruhwiler (CEO)
   + Robert Nagler (CTO)
-    - Evan Carlin (Group Leader)
   + Jonathan Edelen (President)
     - Stephen Coleman (Group Leader)
     - Nathan Cook (Group Leader)
 
 ***
 
-  + Evan Carlin (Senior Software Developer) / Group Leader: Software
+  + Robert Nagler (CTO) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
    
   + Jonathan Edelen (President) / Group Leader: Operations
-    - Claudia Behnke (Controller)
+    - Sara Tredway (Controller)
     - Joan Danver (Senior Operations Manager)
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
