@@ -14,8 +14,7 @@
     - Joan Danver (Senior Operations Manager)
 
   + Nathan Cook (Lead Project Scientist) / Group Leader: Applied Physics
-    - Joshua Einstein-Curtis (Senior Engineer)    
-    - Kathryn Wolfinger (Associate Scientist)
+    - Kathryn Wolfinger (Scientist)
 
   + Stephen Coleman (Senior Project Scientist) / Group Leader: Automation
     - Christopher Hall (Senior Scientist)
