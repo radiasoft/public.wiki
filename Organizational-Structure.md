@@ -1,15 +1,15 @@
-* David Bruhwiler (CEO)
+* Jonathan Edelen (President & CEO)
   + Robert Nagler (CTO)
-  + Jonathan Edelen (President)
-    - Stephen Coleman (Group Leader)
-    - Nathan Cook (Group Leader)
+  + Nathan Cook (Group Leader)
+  + Stephen Coleman (Group Leader)
+  + David Bruhwiler (Principal Scientist)
 
 ***
 
   + Robert Nagler (CTO) / Group Leader: Software
     - Paul Moeller (Principal Software Developer)
    
-  + Jonathan Edelen (President) / Group Leader: Operations
+  + Jonathan Edelen (President & CEO) / Group Leader: Operations
     - Sara Tredway (Controller)
     - Joan Danver (Senior Operations Manager)
 
